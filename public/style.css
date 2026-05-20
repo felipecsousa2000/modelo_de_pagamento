@@ -1,0 +1,39 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    margin:0;
+    padding:30px;
+}
+
+.produtos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.produto{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.produto img{
+    width:100%;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    background:green;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
